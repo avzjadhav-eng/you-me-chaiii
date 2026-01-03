@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>me and you, and some chai &lt;3</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Pacifico&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(180deg, #f7efe5, #efe1d1);
+      color: #4a2f1b;
+      text-align: center;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 2.6em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin-top: 60px;
+      font-size: 1.8em;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.8;
+      margin: 12px 0;
+    }
+
+    .chai-lines p {
+      font-style: italic;
+    }
+
+    button {
+      background: #c89b6d;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      margin: 10px;
+      transition: all 0.3s ease;
+      font-family: 'Playfair Display', serif;
+    }
+
+    button:hover {
+      background: #b5835a;
+      transform: scale(1.05);
+    }
+
+    .letter {
+      display: none;
+      background: rgba(255,255,255,0.7);
+      padding: 20px;
+      margin-top: 15px;
+      border-radius: 15px;
+    }
+
+    .scene {
+      margin: 25px 0;
+      font-style: italic;
+    }
+
+    footer {
+      margin: 80px 0 40px;
+      font-size: 1.1em;
+      font-style: italic;
+    }
+
+    .music {
+      margin-top: 30px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- LANDING -->
+    <h1>me and you, and some chai &lt;3</h1>
+    <p>hi baby. if you’re here, you probably miss me.<br>chai bana lo, jaanu ☕</p>
+
+    <!-- CHAI WITH ME -->
+    <h2>chai with me</h2>
+    <div class="chai-lines">
+      <p>I think of our home together everyday and it drives me further.</p>
+      <p>it’s hard when we argue but you always will bring me home.</p>
+      <p>you’re my sukoon, you’re my chaos.</p>
+      <p>you’re my beginning, middle and end.</p>
+      <p>I love you even on and especially on days you think I wouldn’t.</p>
+    </div>
+
+    <!-- OPEN WHEN -->
+    <h2>open when…</h2>
+
+    <button onclick="toggle('miss')">you miss me</button>
+    <div id="miss" class="letter">
+      <p>hehehe cutu I miss you even more my little baby. I knowwww it’s hard away from me duh I’m amazing but just text or call and I will be there!!!</p>
+    </div>
+
+    <button onclick="toggle('sad')">you’re sad</button>
+    <div id="sad" class="letter">
+      <p>oh baby, come here. I love you so much please just remember I’m holding you close and today, just let it out. call me and cry. and tell me ASAP so I can come over the next day :)</p>
+    </div>
+
+    <button onclick="toggle('doubt')">you doubt yourself</button>
+    <div id="doubt" class="letter">
+      <p>you idiot. how could you even doubt yourself you’re so so perfect. remember I believe in you always and forever.</p>
+    </div>
+
+    <button onclick="toggle('need')">you just need me</button>
+    <div id="need" class="letter">
+      <p>hey.<br>
+      you don’t have to explain anything right now.<br>
+      just know that I’m here, always.<br>
+      even if you’re quiet, even if you don’t know what to say.<br>
+      I’ll sit with you in the silence.<br>
+      you don’t ever have to face things alone — not while I exist.</p>
+    </div>
+
+    <!-- MOVIE SCENES -->
+    <h2>us, like a movie scene</h2>
+    <div class="scene">
+      <p>a quiet room.<br>your voice low.<br>me pretending I’m not smiling.</p>
+    </div>
+    <div class="scene">
+      <p>late nights.<br>too many dreams.<br>us choosing each other anyway.</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      thank you for being the place I go to without moving.
+    </footer>
+
+    <!-- MUSIC NOTE -->
+    <div class="music">
+      🎶 background music: <em>Tum Se Hi</em><br>
+      (play it softly while you read)
+    </div>
+
+  </div>
+
+  <script>
+    function toggle(id) {
+      const el = document.getElementById(id);
+      el.style.display = el.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
